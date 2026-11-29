@@ -1,0 +1,16 @@
+{
+  "accepted_by_scale_type": {
+    "dual": 19,
+    "linear": 20,
+    "log": 20
+  },
+  "max_fraction_error_accepted": 0.0005783619056526912,
+  "mean_fraction_error_accepted": 0.0001555295291055558,
+  "n_accepted": 59,
+  "n_generated": 60,
+  "n_rejected": 1,
+  "reject_reasons": {
+    "at_scale_limit": 1
+  },
+  "tolerance_fraction": 0.008
+}

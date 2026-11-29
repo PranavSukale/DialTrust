@@ -1,0 +1,24 @@
+{
+  "boundary_share": 0.3,
+  "by_slice": {
+    "carry_boundary": {
+      "accepted": 71,
+      "candidates": 90
+    },
+    "normal": {
+      "accepted": 162,
+      "candidates": 210
+    }
+  },
+  "n_accepted": 233,
+  "n_candidates": 300,
+  "n_rejected": 67,
+  "numpy": "1.26.4",
+  "opencv": "4.10.0",
+  "reject_reasons": {
+    "ambiguous_units_dial": 67
+  },
+  "rejection_rate": 0.22333333333333333,
+  "seed": 7007,
+  "split": "heldout"
+}

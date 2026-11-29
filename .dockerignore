@@ -1,0 +1,6 @@
+.git
+.kiro
+__pycache__
+.pytest_cache
+.env
+
