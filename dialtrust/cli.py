@@ -70,6 +70,14 @@ def main(argv=None) -> int:
     e.add_argument("--params-json", type=str, default=None, help="override API sampling params, as JSON")
     e.add_argument("--min-items", type=int, default=50)
     e.add_argument("--min-clean", type=int, default=10, help="clean questions needed for the classical-CV floor check")
+    s4 = sub.add_parser("score-phase4", help="Phase 4: taxonomy, heatmap, calibration, billing")
+    s4.add_argument("--results", type=Path, required=True, help="directory written by `evaluate`")
+    s4.add_argument("--dataset", type=Path, required=True)
+    s4.add_argument("--out", type=Path, default=None, help="output dir (defaults to --results)")
+    r4 = sub.add_parser("report-phase4", help="Phase 4: write Markdown report with charts")
+    r4.add_argument("--phase4-dir", type=Path, required=True)
+    r4.add_argument("--dataset", type=Path, required=True)
+    r4.add_argument("--out", type=Path, default=Path("reports/phase4_report.md"))
     r3 = sub.add_parser("report-phase3", help="Write the Phase 3 harness report")
     r3.add_argument("--results", type=Path, nargs="+", required=True, help="result directories from `evaluate`")
     r3.add_argument("--out", type=Path, default=Path("reports/phase3_report.md"))
@@ -99,6 +107,14 @@ def main(argv=None) -> int:
             return 2
     elif a.cmd == "evaluate":
         return _run_evaluate(a)
+    elif a.cmd == "score-phase4":
+        from .scoring.phase4 import run_phase4
+        s = run_phase4(a.results, a.dataset, a.out)
+        print(json.dumps(s, indent=2, sort_keys=True))
+    elif a.cmd == "report-phase4":
+        from .report.phase4 import write_phase4_report
+        write_phase4_report(a.phase4_dir, a.out, a.dataset)
+        print(f"wrote {a.out}")
     elif a.cmd == "report-phase3":
         from .report.phase3 import write_phase3_report
         write_phase3_report(a.results, a.out)

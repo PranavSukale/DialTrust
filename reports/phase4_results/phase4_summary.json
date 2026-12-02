@@ -1,0 +1,49 @@
+{
+  "billing_mean_error_rupees": {
+    "classical_cv": 0.0,
+    "oracle": 0.0,
+    "random": 143163.87
+  },
+  "calibration_ece": {
+    "classical_cv": 0.0,
+    "oracle": 0.0,
+    "random": 0.4318
+  },
+  "dataset": "datasets/perturbed_v1",
+  "models": [
+    "classical_cv",
+    "oracle",
+    "random"
+  ],
+  "n_rows": 774,
+  "results_dir": "reports/phase3_results",
+  "taxonomy_counts": {
+    "classical_cv": {
+      "abstained": 79,
+      "carry": 0,
+      "correct": 179,
+      "order_of_magnitude": 0,
+      "other": 0,
+      "rotation_direction": 0,
+      "unit_scale": 0
+    },
+    "oracle": {
+      "abstained": 0,
+      "carry": 0,
+      "correct": 258,
+      "order_of_magnitude": 0,
+      "other": 0,
+      "rotation_direction": 0,
+      "unit_scale": 0
+    },
+    "random": {
+      "abstained": 0,
+      "carry": 49,
+      "correct": 17,
+      "order_of_magnitude": 3,
+      "other": 129,
+      "rotation_direction": 0,
+      "unit_scale": 60
+    }
+  }
+}

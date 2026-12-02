@@ -30,11 +30,11 @@ Each phase ends with a run and a check before the next one starts.
 - [ ] 3.5 Tests and run
 
 ## Phase 4: scoring
-- [ ] 4.1 Correctness, taxonomy
-- [ ] 4.2 Heatmaps data, Wilson CI, small-n flag
-- [ ] 4.3 Calibration
-- [ ] 4.4 Billing task and error in rupees
-- [ ] 4.5 Tests and run
+- [x] 4.1 Correctness, taxonomy
+- [x] 4.2 Heatmaps data, Wilson CI, small-n flag
+- [x] 4.3 Calibration
+- [x] 4.4 Billing task and error in rupees
+- [x] 4.5 Tests and run
 
 ## Phase 5: report and replay
 - [ ] 5.1 Markdown and HTML generator with charts

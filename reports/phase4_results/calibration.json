@@ -1,0 +1,170 @@
+{
+  "classical_cv": {
+    "bins": [
+      {
+        "accuracy": 0.0,
+        "bin": 0,
+        "correct": 0,
+        "hi": 0.2,
+        "lo": 0.0,
+        "mean_conf": 0.0,
+        "n": 79
+      },
+      {
+        "accuracy": null,
+        "bin": 1,
+        "correct": 0,
+        "hi": 0.4,
+        "lo": 0.2,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "bin": 2,
+        "correct": 0,
+        "hi": 0.6,
+        "lo": 0.4,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "bin": 3,
+        "correct": 0,
+        "hi": 0.8,
+        "lo": 0.6,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": 1.0,
+        "bin": 4,
+        "correct": 179,
+        "hi": 1.0,
+        "lo": 0.8,
+        "mean_conf": 1.0,
+        "n": 179
+      }
+    ],
+    "ece": 0.0,
+    "high_conf_wrong": {
+      "n_high_conf": 179,
+      "n_high_conf_wrong": 0,
+      "rate_high_conf_wrong": 0.0,
+      "threshold": 0.8
+    }
+  },
+  "oracle": {
+    "bins": [
+      {
+        "accuracy": null,
+        "bin": 0,
+        "correct": 0,
+        "hi": 0.2,
+        "lo": 0.0,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "bin": 1,
+        "correct": 0,
+        "hi": 0.4,
+        "lo": 0.2,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "bin": 2,
+        "correct": 0,
+        "hi": 0.6,
+        "lo": 0.4,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "bin": 3,
+        "correct": 0,
+        "hi": 0.8,
+        "lo": 0.6,
+        "mean_conf": 0.0,
+        "n": 0
+      },
+      {
+        "accuracy": 1.0,
+        "bin": 4,
+        "correct": 258,
+        "hi": 1.0,
+        "lo": 0.8,
+        "mean_conf": 1.0,
+        "n": 258
+      }
+    ],
+    "ece": 0.0,
+    "high_conf_wrong": {
+      "n_high_conf": 258,
+      "n_high_conf_wrong": 0,
+      "rate_high_conf_wrong": 0.0,
+      "threshold": 0.8
+    }
+  },
+  "random": {
+    "bins": [
+      {
+        "accuracy": 0.08888888888888889,
+        "bin": 0,
+        "correct": 4,
+        "hi": 0.2,
+        "lo": 0.0,
+        "mean_conf": 0.0988,
+        "n": 45
+      },
+      {
+        "accuracy": 0.03508771929824561,
+        "bin": 1,
+        "correct": 2,
+        "hi": 0.4,
+        "lo": 0.2,
+        "mean_conf": 0.3094,
+        "n": 57
+      },
+      {
+        "accuracy": 0.05555555555555555,
+        "bin": 2,
+        "correct": 3,
+        "hi": 0.6,
+        "lo": 0.4,
+        "mean_conf": 0.4941,
+        "n": 54
+      },
+      {
+        "accuracy": 0.07017543859649122,
+        "bin": 3,
+        "correct": 4,
+        "hi": 0.8,
+        "lo": 0.6,
+        "mean_conf": 0.6931,
+        "n": 57
+      },
+      {
+        "accuracy": 0.08888888888888889,
+        "bin": 4,
+        "correct": 4,
+        "hi": 1.0,
+        "lo": 0.8,
+        "mean_conf": 0.8919,
+        "n": 45
+      }
+    ],
+    "ece": 0.4318,
+    "high_conf_wrong": {
+      "n_high_conf": 45,
+      "n_high_conf_wrong": 41,
+      "rate_high_conf_wrong": 0.9111111111111111,
+      "threshold": 0.8
+    }
+  }
+}

@@ -1,0 +1,1381 @@
+{
+  "classical_cv": {
+    "A-Q1": {
+      "accuracy": 0.581081081081081,
+      "ci95": [
+        0.4674,
+        0.6868
+      ],
+      "correct": 43,
+      "low_n": false,
+      "n": 74,
+      "taxonomy": {
+        "abstained": 31,
+        "correct": 43
+      }
+    },
+    "B-Q1": {
+      "accuracy": 0.7391304347826086,
+      "ci95": [
+        0.6411,
+        0.818
+      ],
+      "correct": 68,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "abstained": 24,
+        "correct": 68
+      }
+    },
+    "B-Q2": {
+      "accuracy": 0.7391304347826086,
+      "ci95": [
+        0.6411,
+        0.818
+      ],
+      "correct": 68,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "abstained": 24,
+        "correct": 68
+      }
+    },
+    "background_clutter|1": {
+      "accuracy": 0.9090909090909091,
+      "ci95": [
+        0.6226,
+        0.9838
+      ],
+      "correct": 10,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 1,
+        "correct": 10
+      }
+    },
+    "background_clutter|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "background_clutter|3": {
+      "accuracy": 0.9090909090909091,
+      "ci95": [
+        0.6226,
+        0.9838
+      ],
+      "correct": 10,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 1,
+        "correct": 10
+      }
+    },
+    "glare|1": {
+      "accuracy": 0.7777777777777778,
+      "ci95": [
+        0.4526,
+        0.9368
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "abstained": 2,
+        "correct": 7
+      }
+    },
+    "glare|2": {
+      "accuracy": 0.7272727272727273,
+      "ci95": [
+        0.4343,
+        0.9025
+      ],
+      "correct": 8,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 3,
+        "correct": 8
+      }
+    },
+    "glare|3": {
+      "accuracy": 0.5454545454545454,
+      "ci95": [
+        0.2801,
+        0.7873
+      ],
+      "correct": 6,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 5,
+        "correct": 6
+      }
+    },
+    "jpeg_compression|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "jpeg_compression|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "jpeg_compression|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "low_light|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "low_light|2": {
+      "accuracy": 0.36363636363636365,
+      "ci95": [
+        0.1517,
+        0.6462
+      ],
+      "correct": 4,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 7,
+        "correct": 4
+      }
+    },
+    "low_light|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 11
+      }
+    },
+    "motion_blur|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "motion_blur|2": {
+      "accuracy": 0.7,
+      "ci95": [
+        0.3968,
+        0.8922
+      ],
+      "correct": 7,
+      "low_n": false,
+      "n": 10,
+      "taxonomy": {
+        "abstained": 3,
+        "correct": 7
+      }
+    },
+    "motion_blur|3": {
+      "accuracy": 0.18181818181818182,
+      "ci95": [
+        0.0514,
+        0.477
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 9,
+        "correct": 2
+      }
+    },
+    "needle_near_boundary|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_near_boundary|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_near_boundary|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_occlusion|1": {
+      "accuracy": 0.7272727272727273,
+      "ci95": [
+        0.4343,
+        0.9025
+      ],
+      "correct": 8,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 3,
+        "correct": 8
+      }
+    },
+    "needle_occlusion|2": {
+      "accuracy": 0.7272727272727273,
+      "ci95": [
+        0.4343,
+        0.9025
+      ],
+      "correct": 8,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 3,
+        "correct": 8
+      }
+    },
+    "needle_occlusion|3": {
+      "accuracy": 0.6363636363636364,
+      "ci95": [
+        0.3538,
+        0.8483
+      ],
+      "correct": 7,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 4,
+        "correct": 7
+      }
+    },
+    "none|0": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "overall": {
+      "accuracy": 0.6937984496124031,
+      "ci95": [
+        0.6351,
+        0.7469
+      ],
+      "correct": 179,
+      "low_n": false,
+      "n": 258,
+      "taxonomy": {
+        "abstained": 79,
+        "correct": 179
+      }
+    },
+    "perspective_tilt|1": {
+      "accuracy": 0.36363636363636365,
+      "ci95": [
+        0.1517,
+        0.6462
+      ],
+      "correct": 4,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 7,
+        "correct": 4
+      }
+    },
+    "perspective_tilt|2": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "abstained": 11
+      }
+    },
+    "perspective_tilt|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2992
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "abstained": 9
+      }
+    },
+    "scale_dual": {
+      "accuracy": 0.56,
+      "ci95": [
+        0.3707,
+        0.7333
+      ],
+      "correct": 14,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "abstained": 11,
+        "correct": 14
+      }
+    },
+    "scale_linear": {
+      "accuracy": 0.56,
+      "ci95": [
+        0.3707,
+        0.7333
+      ],
+      "correct": 14,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "abstained": 11,
+        "correct": 14
+      }
+    },
+    "scale_log": {
+      "accuracy": 0.625,
+      "ci95": [
+        0.4271,
+        0.7884
+      ],
+      "correct": 15,
+      "low_n": false,
+      "n": 24,
+      "taxonomy": {
+        "abstained": 9,
+        "correct": 15
+      }
+    },
+    "taxonomy_overall": {
+      "abstained": 79,
+      "carry": 0,
+      "correct": 179,
+      "order_of_magnitude": 0,
+      "other": 0,
+      "rotation_direction": 0,
+      "unit_scale": 0
+    }
+  },
+  "oracle": {
+    "A-Q1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.9506,
+        1.0
+      ],
+      "correct": 74,
+      "low_n": false,
+      "n": 74,
+      "taxonomy": {
+        "correct": 74
+      }
+    },
+    "B-Q1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.9599,
+        1.0
+      ],
+      "correct": 92,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "correct": 92
+      }
+    },
+    "B-Q2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.9599,
+        1.0
+      ],
+      "correct": 92,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "correct": 92
+      }
+    },
+    "background_clutter|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "background_clutter|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "background_clutter|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "glare|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7008,
+        1.0
+      ],
+      "correct": 9,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "correct": 9
+      }
+    },
+    "glare|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "glare|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "jpeg_compression|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "jpeg_compression|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "jpeg_compression|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "low_light|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "low_light|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "low_light|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "motion_blur|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "motion_blur|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7225,
+        1.0
+      ],
+      "correct": 10,
+      "low_n": false,
+      "n": 10,
+      "taxonomy": {
+        "correct": 10
+      }
+    },
+    "motion_blur|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "needle_near_boundary|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_near_boundary|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_near_boundary|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.6457,
+        1.0
+      ],
+      "correct": 7,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "correct": 7
+      }
+    },
+    "needle_occlusion|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "needle_occlusion|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "needle_occlusion|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "none|0": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "overall": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.9853,
+        1.0
+      ],
+      "correct": 258,
+      "low_n": false,
+      "n": 258,
+      "taxonomy": {
+        "correct": 258
+      }
+    },
+    "perspective_tilt|1": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "perspective_tilt|2": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7412,
+        1.0
+      ],
+      "correct": 11,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "correct": 11
+      }
+    },
+    "perspective_tilt|3": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7008,
+        1.0
+      ],
+      "correct": 9,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "correct": 9
+      }
+    },
+    "scale_dual": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.8668,
+        1.0
+      ],
+      "correct": 25,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "correct": 25
+      }
+    },
+    "scale_linear": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.8668,
+        1.0
+      ],
+      "correct": 25,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "correct": 25
+      }
+    },
+    "scale_log": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.862,
+        1.0
+      ],
+      "correct": 24,
+      "low_n": false,
+      "n": 24,
+      "taxonomy": {
+        "correct": 24
+      }
+    },
+    "taxonomy_overall": {
+      "abstained": 0,
+      "carry": 0,
+      "correct": 258,
+      "order_of_magnitude": 0,
+      "other": 0,
+      "rotation_direction": 0,
+      "unit_scale": 0
+    }
+  },
+  "random": {
+    "A-Q1": {
+      "accuracy": 0.04054054054054054,
+      "ci95": [
+        0.0139,
+        0.1125
+      ],
+      "correct": 3,
+      "low_n": false,
+      "n": 74,
+      "taxonomy": {
+        "correct": 3,
+        "other": 11,
+        "unit_scale": 60
+      }
+    },
+    "B-Q1": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0401
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "carry": 38,
+        "order_of_magnitude": 3,
+        "other": 51
+      }
+    },
+    "B-Q2": {
+      "accuracy": 0.15217391304347827,
+      "ci95": [
+        0.0929,
+        0.2394
+      ],
+      "correct": 14,
+      "low_n": false,
+      "n": 92,
+      "taxonomy": {
+        "carry": 11,
+        "correct": 14,
+        "other": 67
+      }
+    },
+    "background_clutter|1": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 4,
+        "other": 5,
+        "unit_scale": 2
+      }
+    },
+    "background_clutter|2": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 3,
+        "other": 5,
+        "unit_scale": 3
+      }
+    },
+    "background_clutter|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 1,
+        "other": 8,
+        "unit_scale": 2
+      }
+    },
+    "glare|1": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2992
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "carry": 1,
+        "other": 5,
+        "unit_scale": 3
+      }
+    },
+    "glare|2": {
+      "accuracy": 0.18181818181818182,
+      "ci95": [
+        0.0514,
+        0.477
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 4,
+        "correct": 2,
+        "other": 3,
+        "unit_scale": 2
+      }
+    },
+    "glare|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 5,
+        "other": 4,
+        "unit_scale": 2
+      }
+    },
+    "jpeg_compression|1": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 1,
+        "other": 7,
+        "unit_scale": 3
+      }
+    },
+    "jpeg_compression|2": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 1,
+        "correct": 1,
+        "other": 6,
+        "unit_scale": 3
+      }
+    },
+    "jpeg_compression|3": {
+      "accuracy": 0.18181818181818182,
+      "ci95": [
+        0.0514,
+        0.477
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 2,
+        "other": 5,
+        "unit_scale": 2
+      }
+    },
+    "low_light|1": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 1,
+        "order_of_magnitude": 1,
+        "other": 6,
+        "unit_scale": 1
+      }
+    },
+    "low_light|2": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2588
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "other": 6,
+        "unit_scale": 3
+      }
+    },
+    "low_light|3": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 3,
+        "correct": 1,
+        "other": 5,
+        "unit_scale": 2
+      }
+    },
+    "motion_blur|1": {
+      "accuracy": 0.18181818181818182,
+      "ci95": [
+        0.0514,
+        0.477
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 3,
+        "correct": 2,
+        "other": 3,
+        "unit_scale": 3
+      }
+    },
+    "motion_blur|2": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2775
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 10,
+      "taxonomy": {
+        "carry": 3,
+        "other": 5,
+        "unit_scale": 2
+      }
+    },
+    "motion_blur|3": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 1,
+        "other": 6,
+        "unit_scale": 2
+      }
+    },
+    "needle_near_boundary|1": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.3543
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "order_of_magnitude": 1,
+        "other": 3,
+        "unit_scale": 3
+      }
+    },
+    "needle_near_boundary|2": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.3543
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "carry": 1,
+        "other": 3,
+        "unit_scale": 3
+      }
+    },
+    "needle_near_boundary|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.3543
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 7,
+      "taxonomy": {
+        "other": 5,
+        "unit_scale": 2
+      }
+    },
+    "needle_occlusion|1": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 1,
+        "correct": 1,
+        "other": 7,
+        "unit_scale": 2
+      }
+    },
+    "needle_occlusion|2": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 1,
+        "other": 6,
+        "unit_scale": 2
+      }
+    },
+    "needle_occlusion|3": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 1,
+        "correct": 1,
+        "other": 7,
+        "unit_scale": 2
+      }
+    },
+    "none|0": {
+      "accuracy": 0.18181818181818182,
+      "ci95": [
+        0.0514,
+        0.477
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 2,
+        "other": 4,
+        "unit_scale": 3
+      }
+    },
+    "overall": {
+      "accuracy": 0.06589147286821706,
+      "ci95": [
+        0.0415,
+        0.103
+      ],
+      "correct": 17,
+      "low_n": false,
+      "n": 258,
+      "taxonomy": {
+        "carry": 49,
+        "correct": 17,
+        "order_of_magnitude": 3,
+        "other": 129,
+        "unit_scale": 60
+      }
+    },
+    "perspective_tilt|1": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 1,
+        "other": 5,
+        "unit_scale": 3
+      }
+    },
+    "perspective_tilt|2": {
+      "accuracy": 0.09090909090909091,
+      "ci95": [
+        0.0162,
+        0.3774
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 11,
+      "taxonomy": {
+        "carry": 2,
+        "correct": 1,
+        "other": 6,
+        "unit_scale": 2
+      }
+    },
+    "perspective_tilt|3": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.2992
+      ],
+      "correct": 0,
+      "low_n": true,
+      "n": 9,
+      "taxonomy": {
+        "carry": 1,
+        "order_of_magnitude": 1,
+        "other": 4,
+        "unit_scale": 3
+      }
+    },
+    "scale_dual": {
+      "accuracy": 0.04,
+      "ci95": [
+        0.0071,
+        0.1954
+      ],
+      "correct": 1,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "correct": 1,
+        "other": 7,
+        "unit_scale": 17
+      }
+    },
+    "scale_linear": {
+      "accuracy": 0.08,
+      "ci95": [
+        0.0222,
+        0.2497
+      ],
+      "correct": 2,
+      "low_n": false,
+      "n": 25,
+      "taxonomy": {
+        "correct": 2,
+        "other": 3,
+        "unit_scale": 20
+      }
+    },
+    "scale_log": {
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.138
+      ],
+      "correct": 0,
+      "low_n": false,
+      "n": 24,
+      "taxonomy": {
+        "other": 1,
+        "unit_scale": 23
+      }
+    },
+    "taxonomy_overall": {
+      "abstained": 0,
+      "carry": 49,
+      "correct": 17,
+      "order_of_magnitude": 3,
+      "other": 129,
+      "rotation_direction": 0,
+      "unit_scale": 60
+    }
+  }
+}
