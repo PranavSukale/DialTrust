@@ -1,0 +1,72 @@
+{
+  "coverage": {
+    "dial_counts": [
+      4,
+      5
+    ],
+    "scale_types": [
+      "dual",
+      "linear",
+      "log"
+    ],
+    "units": [
+      "bar",
+      "kPa",
+      "kWh",
+      "m3",
+      "ppm"
+    ]
+  },
+  "n_gauge_bases": 3,
+  "n_images": 166,
+  "n_meter_bases": 4,
+  "n_rejected": 11,
+  "n_twins": 159,
+  "numpy": "1.26.4",
+  "opencv": "4.10.0",
+  "reject_reasons": {
+    "ambiguous_units_dial": 2,
+    "near_duplicate": 1,
+    "no_eligible_dial": 6,
+    "no_visible_change": 1,
+    "verifier_disagreement": 1
+  },
+  "reject_stages": {
+    "base_gate": 2,
+    "dedupe": 2,
+    "perturbation": 6,
+    "verifier_gate": 1
+  },
+  "seed": 7101,
+  "split": "heldout",
+  "twins_by_cell": {
+    "background_clutter|1": 7,
+    "background_clutter|2": 7,
+    "background_clutter|3": 7,
+    "glare|1": 6,
+    "glare|2": 7,
+    "glare|3": 7,
+    "jpeg_compression|1": 7,
+    "jpeg_compression|2": 7,
+    "jpeg_compression|3": 7,
+    "low_light|1": 7,
+    "low_light|2": 7,
+    "low_light|3": 7,
+    "motion_blur|1": 7,
+    "motion_blur|2": 6,
+    "motion_blur|3": 7,
+    "needle_near_boundary|1": 5,
+    "needle_near_boundary|2": 5,
+    "needle_near_boundary|3": 5,
+    "needle_occlusion|1": 7,
+    "needle_occlusion|2": 7,
+    "needle_occlusion|3": 7,
+    "perspective_tilt|1": 7,
+    "perspective_tilt|2": 7,
+    "perspective_tilt|3": 6
+  },
+  "verifier_status": {
+    "agree": 104,
+    "unreadable": 55
+  }
+}

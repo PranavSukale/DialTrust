@@ -1,7 +1,7 @@
 IMAGE ?= dialtrust
 RUN = docker run --rm -v "$(CURDIR)/datasets:/app/datasets" -v "$(CURDIR)/reports:/app/reports" $(IMAGE)
 
-.PHONY: build test gen-gauges gen-meters verify-meters report-phase1 demo
+.PHONY: build test gen-gauges gen-meters verify-meters report-phase1 gen-dataset report-phase2 demo
 
 build:
 	docker build -t $(IMAGE) .
@@ -21,6 +21,13 @@ verify-meters:
 
 report-phase1:
 	$(RUN) python -m dialtrust.cli report-phase1 --dataset datasets/meters_v1 --out reports/phase1_report.md
+
+# Phase 2: paired perturbation dataset (seed 7101 is in the held-out range).
+gen-dataset: build
+	$(RUN) python -m dialtrust.cli gen-dataset --n-gauges 3 --n-meters 4 --seed 7101 --out datasets/perturbed_v1
+
+report-phase2:
+	$(RUN) python -m dialtrust.cli report-phase2 --dataset datasets/perturbed_v1 --out reports/phase2_report.md
 
 # Extended in later phases to run generate -> verify -> evaluate -> report.
 demo: gen-gauges

@@ -149,3 +149,14 @@ def render_gauge(p: GaugeParams) -> np.ndarray:
     cv2.fillConvexPoly(img, np.array([_p(*q) for q in pts], dtype=np.int32), NEEDLE_BGR, cv2.LINE_AA, SH)
     _circle(img, (cx, cy), R * HUB_R, NEEDLE_BGR)
     return img
+
+
+def gauge_layout(p: GaugeParams) -> dict:
+    """Pixel geometry for the perturbation engine. Mirrors render_gauge."""
+    g = gauge_geometry(p)
+    R = g["R"]
+    return {"size": (p.size, p.size),
+            "dials": [{"k": 0, "cx": g["cx"], "cy": g["cy"], "R": R, "theta": p.theta(),
+                       "tip": NEEDLE_LEN * R, "tail": TAIL_LEN * R, "needle_w": 3.5,
+                       "hub_r": HUB_R * R, "needle_bgr": NEEDLE_BGR}],
+            "protect_boxes": []}

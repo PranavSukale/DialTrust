@@ -1,0 +1,54 @@
+[
+  {
+    "name": "dataset_size",
+    "passed": true,
+    "detail": "258 questions (need >= 50)",
+    "data": {
+      "n": 258
+    }
+  },
+  {
+    "name": "image_hashes",
+    "passed": true,
+    "detail": "all image hashes match",
+    "data": {
+      "mismatches": 0
+    }
+  },
+  {
+    "name": "oracle_perfect",
+    "passed": true,
+    "detail": "oracle accuracy 1.0000, valid JSON 1.0000 (need 1.0 and 1.0)",
+    "data": {
+      "accuracy": 1.0,
+      "valid": 1.0
+    }
+  },
+  {
+    "name": "anti_oracle_zero",
+    "passed": true,
+    "detail": "always-wrong model accuracy 0.0000 (need 0.0)",
+    "data": {
+      "accuracy": 0.0
+    }
+  },
+  {
+    "name": "random_near_chance",
+    "passed": true,
+    "detail": "random accuracy 0.0659; analytic chance 0.0471; limit 0.1027 (chance + 4 sd + 1/n)",
+    "data": {
+      "accuracy": 0.06589147286821706,
+      "chance": 0.04713847545219619,
+      "limit": 0.1027230243783106
+    }
+  },
+  {
+    "name": "classical_cv_floor",
+    "passed": true,
+    "detail": "classical CV accuracy 1.0000 on 11 clean questions (need >= 0.95, n >= 5)",
+    "data": {
+      "accuracy": 1.0,
+      "n": 11
+    }
+  }
+]

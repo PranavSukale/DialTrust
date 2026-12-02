@@ -1,6 +1,9 @@
 .git
 .kiro
+.venv
 __pycache__
 .pytest_cache
 .env
-
+datasets
+reports
+scratch_*

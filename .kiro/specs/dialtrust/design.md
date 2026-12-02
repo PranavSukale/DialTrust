@@ -82,3 +82,15 @@ Python builds Markdown and a self-contained HTML (charts as inline PNG via matpl
 - Verifier shares colour assumptions with the renderer's style (red needle). Disclosed.
 - Heavy perturbations can make the verifier fail on valid images. They are labelled, not silently dropped.
 - Real-model results depend on API keys (requirements section 5).
+
+
+## 12. Phase 2 as built: perturbation engine, manifest, dedupe
+
+- Seven pixel factors (glare, motion blur, perspective tilt, low light, needle occlusion, JPEG, clutter) are applied to the finished base image. The eighth, `needle_near_boundary`, changes parameters and re-renders (meters: one dial's offset, true value unchanged; gauges: value moves toward a scale end, truth changes).
+- Three levels per factor. The three levels share one random stream, so only magnitude changes. Level tables live in `dialtrust/perturb/ops.py`.
+- Determinacy guards: glare must leave the needle tip below 50% opacity (40 placement tries, else rejected); occlusion hides at most 80% of the needle and never the tip; clutter never touches dial discs or the units text.
+- Severity revisions made from a dev sample before any held-out run: blur lengths (0.04/0.08/0.14 of dial radius), tilt camera distance (3x image size), glare tip threshold. None used verifier results.
+- Twin acceptance follows R6.5: unreadable twins are kept and flagged `verifier_unreadable`; confident misreads are rejected to the ledger. The report lists per factor and level how many were removed this way.
+- Dedupe: exact SHA-256; cross-base dHash (256 bit, Hamming <= 10, same family); twin must visibly differ from its base (mean gray difference or share of changed pixels); adjacent levels must differ. Every drop is a ledger row.
+- Bases are stratified: gauge scale types cycle linear/log/dual; meter dial counts alternate 4 and 5.
+- Files: `manifest.jsonl` (public metadata, hashes, factor, level), `answer_key.jsonl`, `questions.jsonl`, `rejection_ledger.jsonl`, `summary.json`.

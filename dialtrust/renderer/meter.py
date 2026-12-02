@@ -292,3 +292,27 @@ def render_meter(p: MeterParams) -> np.ndarray:
     xx = np.linspace(-1, 1, w2, dtype=np.float32)[None, :, None]
     img *= 1.0 + st["light_amp"] * st["light_dir"] * xx
     return np.clip(img, 0, 255).astype(np.uint8)
+
+
+def meter_layout(p: MeterParams) -> dict:
+    """Pixel geometry of the rendered image (output coordinates). Mirrors render_meter exactly.
+
+    Used by the perturbation engine to place occluders and protect dials. Not used by the verifier.
+    """
+    rng = np.random.default_rng(np.random.SeedSequence([p.style_seed, 17]))
+    st = _style(rng)
+    R, n, gap, mg, header = st["R"], p.n_dials, st["gap"], st["margin"], 48
+    W = 2 * mg + n * 2 * R + (n - 1) * gap
+    H = header + 2 * R + 2 * mg
+    cy = header + mg + R
+    e = observed_positions(p.vq, list(p.deltas))
+    dials = []
+    for slot in range(n):
+        k = n - 1 - slot
+        dials.append({"k": k, "cx": float(mg + R + slot * (2 * R + gap)), "cy": float(cy), "R": float(R),
+                      "theta": angle_of(e[k], k), "tip": st["tip"] * R, "tail": st["tail"] * R,
+                      "needle_w": st["width"] * R, "hub_r": st["hub"] * R, "needle_bgr": st["needle"]})
+    (tw, th_), _ = cv2.getTextSize(p.units, st["font"], 0.9 * SS, 2 * SS)
+    tw, th_ = tw / SS, th_ / SS
+    bbox = (W / 2 - tw / 2 - 6, header / 2 - th_ / 2 - 8, W / 2 + tw / 2 + 6, header / 2 + th_ / 2 + 8)
+    return {"size": (W, H), "dials": dials, "protect_boxes": [bbox]}

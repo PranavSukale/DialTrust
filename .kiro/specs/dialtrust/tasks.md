@@ -17,10 +17,10 @@ Each phase ends with a run and a check before the next one starts.
 - [x] 1.4 Tests and run
 
 ## Phase 2: perturbation, manifest, dedupe
-- [ ] 2.1 Eight perturbation factors x 3 levels
-- [ ] 2.2 Manifest JSONL with hashes, factor, level
-- [ ] 2.3 Dedupe (sha256 + dHash)
-- [ ] 2.4 Tests and run
+- [x] 2.1 Eight perturbation factors x 3 levels
+- [x] 2.2 Manifest JSONL with hashes, factor, level
+- [x] 2.3 Dedupe (sha256 + dHash)
+- [x] 2.4 Tests and run
 
 ## Phase 3: models and self-test
 - [ ] 3.1 Adapter interface, oracle, random, classical CV
