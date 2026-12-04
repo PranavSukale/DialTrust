@@ -72,7 +72,7 @@ dialtrust/
 │   └── stats.py        # Wilson CI, fmt_rate, MIN_CELL_N flag
 │
 ├── questions/          # Prompt builders (Q1 reading, Q2 single digit, Q3 billing)
-├── report/             # Phase 1–4 report generators (Markdown + embedded PNG charts)
+├── report/             # Phase 1–5 report generators (Markdown + embedded PNG charts)
 │
 ├── pipeline.py         # Family A: generate → verify → manifest
 ├── meter_pipeline.py   # Family B: generate → verify → manifest
@@ -95,8 +95,9 @@ reports/
 ├── phase4_report.md    # Taxonomy, heatmap charts, calibration, billing
 └── phase4_results/     # enriched_results.jsonl, heatmap.json, calibration.json, billing.json
 
-tests/                  # 148 pytest tests; all pass in Docker
-docs/meter_spec.md      # Written contract: carry rule, angle convention, determinacy rules
+demo/DEMO.md            # 3-minute walkthrough script with terminal commands
+docs/TECHNICAL.md       # Design decisions, assumptions, models declared, API key guide
+tests/                  # 164 pytest tests; all pass in Docker
 Dockerfile              # python:3.11-slim + pinned deps
 Makefile                # build / test / gen-* / evaluate / score-phase4 / report-* / demo
 requirements.txt        # opencv-python-headless, numpy, matplotlib, pytest, hypothesis
@@ -284,6 +285,7 @@ make score-phase4        # Phase 4: taxonomy + calibration + billing
 make report-phase4       # write reports/phase4_report.md
 
 # add a real API model (key from environment variable)
+# Pass your API key at runtime using -e flag:
 docker run --rm \
   -e OPENAI_API_KEY \
   -v "$(pwd)/datasets:/app/datasets" \
@@ -307,6 +309,35 @@ docker run --rm \
     --cache cache \
     --replay
 ```
+
+### Running the demo in Docker
+
+The demo pipeline evaluates models on a small dataset. To run it with API models, pass the required key at runtime:
+
+```bash
+# For Gemini (default demo model)
+docker run --rm \
+  -e GEMINI_API_KEY=your_key_here \
+  -v "$(pwd)/datasets:/app/datasets" \
+  -v "$(pwd)/reports:/app/reports" \
+  dialtrust make demo
+
+# For OpenAI GPT-4o
+docker run --rm \
+  -e OPENAI_API_KEY=your_key_here \
+  -v "$(pwd)/datasets:/app/datasets" \
+  -v "$(pwd)/reports:/app/reports" \
+  dialtrust make demo
+
+# For Anthropic Claude
+docker run --rm \
+  -e ANTHROPIC_API_KEY=your_key_here \
+  -v "$(pwd)/datasets:/app/datasets" \
+  -v "$(pwd)/reports:/app/reports" \
+  dialtrust make demo
+```
+
+The API keys are **never** baked into the Docker image. They must be provided at runtime for security.
 
 ---
 
@@ -334,7 +365,7 @@ docker run --rm \
 - The gauge verifier finds the needle by red colour. A non-red needle would be missed.
 - The meter verifier assumes the direction convention from `docs/meter_spec.md`. It does not read printed digit labels, so a non-standard meter would be misread.
 - No multimodal API model has been evaluated yet. The API adapters (OpenAI, Anthropic, Gemini) are exercised against a fake transport in the test suite but have not been run against live services. Results will be recorded in `cache/` and committed when keys are available, enabling full replay.
-- Phase 5 (HTML report with failure-example gallery) and Phase 6 (demo script) are not yet complete.
+- Phase 5 (HTML report) and Phase 6 (demo script) are now complete. The HTML report is at `reports/full_report.html`; the walkthrough script is at `demo/DEMO.md`.
 
 ---
 
@@ -347,8 +378,9 @@ tests/test_meter_pipeline.py  12 tests  Phase 1: pipeline, determinism, question
 tests/test_perturb.py         41 tests  Phase 2: operators, boundary twins, dedupe, integration
 tests/test_models.py          39 tests  Phase 3: parser, cache, API adapters, baselines, self-test, CLI
 tests/test_phase4.py          34 tests  Phase 4: tariff, calibration, taxonomy, heatmap, report
+tests/test_phase5.py          16 tests  Phase 5: HTML report, failure examples, demo pipeline, determinism
 ─────────────────────────────────────────────────────────────────────────────────────────────
-Total                        148 tests  all pass in Docker (python:3.11-slim, OpenCV 4.10, NumPy 1.26)
+Total                        164 tests  all pass in Docker (python:3.11-slim, OpenCV 4.10, NumPy 1.26)
 ```
 
 ---
